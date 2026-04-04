@@ -1,7 +1,6 @@
 import React, { Component } from 'react';
 
 import '../App.css';
-import addImg from '../assets/add.png';
 
 /**
  * It holds overall component logic of add todo input.
@@ -81,8 +80,8 @@ class AddTodoInput extends Component {
           onChange={this.updateStateContent}
         />
 
-        <button onClick={this.addTodo}>
-          <img src={addImg} alt="add" title="Add Button" />
+        <button onClick={this.addTodo} title="Add">
+          <i className="material-icons">add</i>
         </button>
       </div>
     );

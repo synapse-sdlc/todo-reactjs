@@ -29,7 +29,7 @@ const Container = props => {
       );
     })
   ) : (
-    <div>No todo item</div>
+    <div className="empty-state">No tasks yet — add one above.</div>
   );
 
   return <div>{todoListEl}</div>;
