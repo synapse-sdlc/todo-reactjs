@@ -1,6 +1,6 @@
-import React from 'react';
+import React from "react";
 
-import ListItem from './ListItem';
+import ListItem from "./ListItem";
 
 /**
  * It renders TodoList.
@@ -8,16 +8,12 @@ import ListItem from './ListItem';
  * @param {object} props
  * @returns {object}
  */
-const Container = props => {
-  const {
-    todoList,
-    toggleTodoItemCompleted,
-    deleteTodoItem,
-    editTodoItem
-  } = props;
+const Container = (props) => {
+  const { todoList, toggleTodoItemCompleted, deleteTodoItem, editTodoItem } =
+    props;
 
   const todoListEl = todoList.length ? (
-    todoList.map(todoItem => {
+    todoList.map((todoItem) => {
       return (
         <ListItem
           key={todoItem.id}
@@ -29,7 +25,7 @@ const Container = props => {
       );
     })
   ) : (
-    <div className="empty-state">No tasks yet — add one above.</div>
+    <div className="empty-state">No tasks yet — please add one above.</div>
   );
 
   return <div>{todoListEl}</div>;
